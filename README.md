@@ -8,10 +8,10 @@ Entry for the make.fun bounty
 [One-Line Recipe for the Perfect Pancakes](https://make.fun/competitions/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 (bounty page: https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08).
 
-## The entry
+## The entry (v2)
 
 ```
-Mix 250g flour:300ml buttermilk, 2tsp baking powder, ½tsp soda, pinch salt, 1 yolk, 40g brown butter till lumpy; rest 10min, fold in whipped white, fry 80ml at 190°C till bubbles pop/edges set, flip.
+Mix 250g flour:300ml buttermilk, 2tsp baking powder, ½tsp soda, 25g sugar, 3g salt, 1 yolk, 40g brown butter till lumpy; rest 10min, fold whipped white, fry 80ml at 190°C till bubbles pop, flip 1min.
 ```
 
 199 characters, one sentence. `main.py` writes exactly that line to
@@ -22,12 +22,15 @@ Mix 250g flour:300ml buttermilk, 2tsp baking powder, ½tsp soda, pinch salt, 1 y
 The judge weighs, in order: a complete ratio/leavening/rest/heat/
 flip-cue recipe in one sentence; concrete amounts throughout; one
 memorable plausible trick; cookable exactly as written; and one
-fluent rhythmic sentence. The 250g:300ml colon states the ratio and
-both amounts, the soda meets its acid in the buttermilk, the rest
-is in minutes, the pan heat is a temperature, and the flip cue is
-bubbles popped with edges set - not merely bubbles formed. The
-trick is double and integrated: brown butter for fat, nutty flavour
-and golden solids, and the whipped white folded in only after the
-rest so the foam that makes the stack tall survives. See
-`CANDIDATES.md` for 22 candidates, the rubric sliced per criterion,
-and the head-to-head gate that picked this line.
+fluent rhythmic sentence. v1 (round 1 rank 396/2015) had the trick -
+brown butter plus the whipped white folded in only after the rest,
+so the foam that makes the stack tall survives - but left three
+guesses: a pinch of salt, no sugar, and no second-side time. v2
+keeps the trick and fixes all three inside the same 199 characters:
+25g sugar, an exact 3g salt, and "flip 1min" to finish. The
+250g:300ml colon states the ratio and both amounts, the soda meets
+its acid in the buttermilk, the rest is in minutes, the pan heat
+is a temperature, and the flip cue is bubbles popped. See
+`CANDIDATES.md` for the 20 v2 candidates, the rubric sliced per
+criterion, and the head-to-head gate v2 won against v1 at
+criterion 2 (concrete amounts) and criterion 4 (no guessed step).
